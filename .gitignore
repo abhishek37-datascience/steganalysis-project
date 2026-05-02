@@ -1,0 +1,14 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Large/raw datasets and generated image corpora
+data/_raw/
+data/cover/
+data/stego/
+*.zip
+
+# Large or generated model binaries
+models/*.pkl
+
+# Keep lightweight metadata and configs only
