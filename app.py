@@ -25,7 +25,7 @@ PIPELINE_PATH = MODELS_DIR / "pipeline_tuned.pkl"
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-import src.features as ft  
+import features as ft  
 
 
 # -----------------------------
